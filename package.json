@@ -1,0 +1,13 @@
+{
+  "name": "douban-proxy",
+  "version": "1.0.0",
+  "description": "豆瓣API代理服务 - 为科技风暴APP提供豆瓣数据访问",
+  "main": "api/douban.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "keywords": ["douban", "proxy", "cors", "vercel"],
+  "author": "",
+  "license": "MIT"
+}
